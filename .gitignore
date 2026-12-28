@@ -1,0 +1,3 @@
+# Build output (build with build.bat; binaries belong in GitHub Releases)
+*.exe
+*.pdb
